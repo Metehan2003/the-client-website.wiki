@@ -1,6 +1,7 @@
 Breakdownschets en normale schetsen.
 ![MicrosoftTeams-image (4)](https://github.com/Metehan2003/the-client-website/assets/144008559/c5591f62-9d84-47f7-8927-a1b660abf843)
 ![MicrosoftTeams-image (3)](https://github.com/Metehan2003/the-client-website/assets/144008559/63eed9f4-a74d-4b1c-98bf-ac7c9584b638)
+![MicrosoftTeams-image (6)](https://github.com/Metehan2003/the-client-website/assets/144008559/cca7d6ba-f122-4abe-83bc-b2740725d4eb)
 
 Wireframe:
 https://wireframe.cc/xQUwDa
