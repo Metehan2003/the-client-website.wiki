@@ -1,6 +1,6 @@
 Schetsen Handprint Footprint.
 ![Image (3)](https://github.com/Metehan2003/the-client-website/assets/144008559/a10dbedb-ea60-4c75-9202-c0d7ce7182ff)
-![Image (2)](https://github.com/Metehan2003/the-client-website/assets/144008559/657c6095-b89f-4aac-bcb8-16c8f9d542d7)
+
 
 Informatie en briefing Client website.
 ![MicrosoftTeams-image (2)](https://github.com/Metehan2003/the-client-website/assets/144008559/0540761c-8042-4a03-b162-8e7dc6d0babd)
