@@ -61,3 +61,5 @@ We vertrouwen erop u hiermee voldoende te hebben geïnformeerd. Heeft u na het l
 Met vriendelijke groet,
 
 Squad 1E
+
+Debriefing goedgekeurd door opdrachtgever.
