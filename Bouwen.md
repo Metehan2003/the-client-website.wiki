@@ -1,3 +1,6 @@
+Update site: 
+![Image (13)](https://github.com/Metehan2003/the-client-website/assets/144008559/90e6e54c-1ad8-4ba9-b01e-2f110c1eb7f7)
+
 Ik wil vanaf nu deze 5 code conventies gebruiken van de site Google HTML/CSS Style Guide:
 
 Semantics: HTML elementen gebruiken waarvoor ze bedoelt zijn bijvoorbeeld p gebruiken voor paragraaf.
