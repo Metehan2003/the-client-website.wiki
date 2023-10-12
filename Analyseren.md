@@ -1,3 +1,5 @@
+Feedback van opdrachtgever na een review via Teams:
+![Image (14)](https://github.com/Metehan2003/the-client-website/assets/144008559/639b47bb-5df2-44c6-a3e3-c7c6c2ba4f0a)
 
 
 Informatie en briefing Client website.
