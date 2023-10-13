@@ -1,4 +1,10 @@
 Feedback van opdrachtgever na een review via Teams:
+1. Het moet gaan om de situatie van nu en geen doelstellingen.
+2. Het moet gaan om resultaten van een bedrijf.
+4. De site moet resultaten laten zien van 1 bedrijf.
+5. Ondernemer moet meer inzicht kunnen hebben.
+
+
 ![Image (14)](https://github.com/Metehan2003/the-client-website/assets/144008559/639b47bb-5df2-44c6-a3e3-c7c6c2ba4f0a)
 
 
