@@ -7,7 +7,7 @@ Feedback opdrachtgever: https://github.com/Metehan2003/the-client-website/issues
 
 
 Schetsen layout css opdracht 
-![Image (3)](https://github.com/Metehan2003/the-client-website/assets/144008559/a10dbedb-ea60-4c75-9202-c0d7ce7182ff)
+
 schets Handprint Footprint
 
 ![Image (2)](https://github.com/Metehan2003/the-client-website/assets/144008559/ed76280b-8ade-437d-a350-970b41984a84)
