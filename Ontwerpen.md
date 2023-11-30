@@ -6,6 +6,9 @@ Feedback opdrachtgever: https://github.com/Metehan2003/the-client-website/issues
 
 
 
+
+
+
 Schetsen layout css opdracht 
 
 schets Handprint Footprint
