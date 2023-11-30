@@ -1,3 +1,10 @@
+Figna ontwerp the client site:
+
+![image](https://github.com/Metehan2003/the-client-website/assets/144008559/7355b236-c10e-49af-b78d-40668587c0ce)
+
+
+
+
 Schetsen layout css opdracht 
 ![Image (3)](https://github.com/Metehan2003/the-client-website/assets/144008559/a10dbedb-ea60-4c75-9202-c0d7ce7182ff)
 schets Handprint Footprint
